@@ -17,7 +17,7 @@
 2. **Clone the repository to your local machine.**
 
    ```sh
-   https://github.com/LokeshKumar710/Fruit-Health-and-Fruit-Recognition-System.git
+   https://github.com/shashankpatnam/Fruit-Health-and-Fruit-Recognition-System
 
 3. **Install Flask, Keras and Numpy**
 4. **Run the ao1.py file and you can see the output in**
